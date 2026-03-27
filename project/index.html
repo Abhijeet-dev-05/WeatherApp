@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Weather Forecast</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="app-wrapper">
+        <div class="weather-card glass">
+
+            <div class="search-box">
+                <input type="text" id="location" placeholder="Search City, Zip or Country...">
+                <button id="searchBtn">
+                    <svg viewBox="0 0 24 24" fill="none" width="22" height="22" stroke="currentColor" stroke-width="2.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+            </div>
+
+            <div id="loading" class="state-msg hidden">
+                <div class="spinner"></div>
+                <p>Tracking the atmosphere...</p>
+            </div>
+
+            <div id="errorMsg" class="error-text hidden">Location uncharted. Please try again.</div>
+
+            <div id="weatherInfo" class="weather-info hidden">
+                <!-- Javascript injects actual real-time dashboard here -->
+            </div>
+
+        </div>
+    </div>
+
+    <script src="first.js"></script>
+</body>
+
+</html>
